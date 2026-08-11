@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Login Screen -->
+    <color name="login_bg">#121019</color>
+    <color name="login_input_bg">#E1D9E1</color>
+    <color name="login_btn_purple">#6750A4</color>
+    <color name="login_text_purple">#9381FF</color>
+
+    <!-- Chat Screen -->
+    <color name="chat_header_bg">#E6DFF3</color>
+    <color name="chat_bg">#F8F4FF</color>
+    <color name="chat_bubble_bg">#E9E1F5</color>
+    <color name="chat_bubble_sent">#E9E1F5</color>
+    <color name="chat_bubble_received">#E9E1F5</color>
+    <color name="chat_text_main">#49454F</color>
+    <color name="chat_text_sender">#7D7885</color>
+    <color name="chat_input_bg">#E7E0E8</color>
+
+    <!-- Compatibility -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="gray_400">#BDBDBD</color>
+    <color name="gray_600">#757575</color>
+    <color name="gray_800">#424242</color>
+    <color name="text_secondary_dark">#B3FFFFFF</color>
+</resources>
